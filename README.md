@@ -94,6 +94,25 @@ CSV outputs include:
 
 Cluster labels are **candidate annotations** based on marker expression and should not be interpreted as definitive cell identities. In particular, pigment-lineage-associated clusters are described cautiously.
 
+## Key Visualizations
+
+### Annotated UMAP
+
+![Annotated UMAP](figures/umap_annotated.png)
+
+### Cluster Abundance Comparison
+
+![Cluster Abundance](figures/cluster_abundance_comparison.png)
+
+### Cluster Sample Composition
+
+![Sample Composition](figures/cluster_sample_comparison.png)
+
+### Pigment Marker Comparison
+
+![Pigment Markers](figures/pigment_marker_comparison.png)
+
+
 ## Software
 
 The workflow was run with R 4.6.1 and Seurat 5.6.0. Required R packages:
