@@ -1,0 +1,7 @@
+library(Seurat)
+control <- readRDS("results/control_seurat_qc.rds")
+mutant <- readRDS("results/mutant_seurat_qc.rds")
+control <- subset(control, subset=nFeature_RNA >= 200 & percent.mt < 10)
+mutant <- subset(mutant, subset=nFeature_RNA >= 200 & percent.mt < 10)
+cat("Cells retained — control:", ncol(control), "mutant:", ncol(mutant), "\n")
+saveRDS(control, "results/control_filtered.rds"); saveRDS(mutant, "results/mutant_filtered.rds")
